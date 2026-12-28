@@ -26,7 +26,7 @@
 - **启用官方原版有线网卡驱动**：已移除第三方 `IntelLucy.kext`，主板板载 Intel 网卡直接使用 macOS 自带官方原版驱动 `com.apple.DriverKit-AppleEthernetE1000`（DriverKit），无需额外注入 kext，稳定性和系统更新兼容性更好。
 - **注入 AMD Radeon Pro W6600X 显卡信息**：通过 `SSDT-W6600X-GPU-SPOOF.aml`（ACPI 重命名 `RX6600XT-to-W6600X`）与 `DeviceProperties` 注入，将 RX 6600 XT 伪装识别为 `AMD Radeon Pro W6600X`，包含 `ATY,DeviceName`、`ATY,FamilyName`、`model`、`ATY,Rom#`、`ATY,EFIVersion`、`hda-gfx` 等完整属性，并补齐 HDMI/DP 音频设备属性，用于驱动加速与显示输出。
 - **SMBIOS**：`MacPro7,1`。
-- **常用驱动与补丁**：Lilu、VirtualSMC（含 SMCProcessor / SMCSuperIO / SMCRadeonSensors）、CPUFriend + CPUFriendDataProvider、CpuTopologyRebuild、RestrictEvents、Applessd、SimpleBCM、DisplayBrightness、IntelPowerMSR、HybridPM、AMFIPass；ACPI 包含 `SSDT-EC`、`SSDT-PLUG-ALT`、`SSDT-USB-Reset`、`SSDT-USBX`、`SSDT-PRW`、`SSDT-SBUS`、`SSDT-RTCAWAC`、`SSDT-ROG-Z690E-XHCI`（USB 25 端口映射）等。
+- **常用驱动与补丁**：Lilu、VirtualSMC（含 SMCProcessor / SMCSuperIO / SMCRadeonSensors）、CPUFriend + CPUFriendDataProvider、CpuTopologyRebuild、RestrictEvents、Applessd、SimpleBCM、DisplayBrightness、IntelPowerMSR、HybridPM、AMFIPass；ACPI 包含 `SSDT-EC`、`SSDT-PLUG-ALT`、`SSDT-PRW`、`SSDT-SBUS`、`SSDT-RTCAWAC`、`SSDT-ROG-Z690E-XHCI`（USB 25 端口映射）等，已清理旧配置与未使用的临时文件，仅保留当前生效的 SSDT。
 
 ## 安装方法
 
