@@ -2,6 +2,24 @@
 
 华硕 ROG STRIX Z690-E GAMING WIFI 主板的 OpenCore EFI 引导配置，配套 Release 提供可直接使用的 `EFI` 压缩包。
 
+> macOS Tahoe 26.7.3 (25G342) · 12th Gen Intel Core i5-12600K · 32 GB DDR5 6800 MHz · AMD Radeon Pro W6600X (8 GB, Metal 3) · OpenCore 109
+
+<p align="center">
+  <img src="images/04-hardware.jpg" width="640" alt="整机实拍" />
+</p>
+<p align="center"><sub>整机实拍 · 机箱内副屏实时显示 CPU / GPU 状态</sub></p>
+
+<p align="center">
+  <img src="images/01-about-this-hack.png" width="420" alt="About This Hack" />
+  <img src="images/02-hackintool-system.png" width="420" alt="Hackintool 系统信息" />
+</p>
+<p align="center"><sub>About This Hack 概览 · Hackintool 显卡与系统信息（Metal 设备名称：AMD Radeon Pro W6600X）</sub></p>
+
+<p align="center">
+  <img src="images/03-system-information.png" width="420" alt="系统信息" />
+</p>
+<p align="center"><sub>系统信息 · macOS 26.7.3 / MacPro7,1 / OpenCore 109</sub></p>
+
 ## 主要特点
 
 - **已清除三码**：`config.plist` 中 `PlatformInfo → Generic` 的 `MLB`、`ROM`、`SystemSerialNumber`、`SystemUUID` 全部留空，`CustomMemory` 为 `false`，`Automatic` 为 `true`。首次启动由 OpenCore 自动生成并写入 NVRAM，不携带任何个人机器序列号，避免与他人重复。
