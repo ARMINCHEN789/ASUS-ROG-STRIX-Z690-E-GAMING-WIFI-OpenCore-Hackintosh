@@ -4,6 +4,13 @@
 
 > macOS Tahoe 26.7.3 (25G342) · 12th Gen Intel Core i5-12600K · 32 GB DDR5 6800 MHz · AMD Radeon Pro W6600X (8 GB, Metal 3) · OpenCore 109
 
+**实机驱动状态（完美可用）**
+
+- **显卡**：AMD Radeon Pro W6600X 8 GB，`Metal 3` / QE/CI 完全启用，硬件加速、图形渲染与显示输出正常，外接显示器 `U27G3X (3008 × 1692)` 正常点亮。
+- **声卡**：主板板载声卡与 HDMI / DP 数字音频输出正常，系统音频设备识别完整。
+- **网卡**：板载 Intel 有线网卡使用 macOS 官方原版 `com.apple.DriverKit-AppleEthernetE1000` DriverKit 驱动，Wi-Fi 与蓝牙均正常工作。
+- **隔空投送与连续互通**：AirDrop 隔空投送、Handoff 接力等功能正常可用；VALKYRIE 240×240 USB 副屏可长时间持续投送，稳定运行。
+
 <p align="center">
   <img src="images/04-hardware.jpg" width="640" alt="整机实拍" />
 </p>
